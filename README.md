@@ -4,7 +4,7 @@ A single shared chat room with a Go WebSocket server and a React frontend built 
 
 ## Run locally
 
-Use Go 1.23 or newer and Node.js 22.12 or newer.
+Use Go 1.27.5 or newer and Node.js 22.12 or newer.
 
 Start Go from one terminal:
 
